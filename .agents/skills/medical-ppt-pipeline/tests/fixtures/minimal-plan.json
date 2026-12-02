@@ -1,0 +1,11 @@
+{
+  "schema": "medical-ppt-six-account-plan-v1",
+  "accounts": [
+    {
+      "account_id": "fixture-account",
+      "items": [
+        { "source_ppt": "fixture-input.pptx" }
+      ]
+    }
+  ]
+}

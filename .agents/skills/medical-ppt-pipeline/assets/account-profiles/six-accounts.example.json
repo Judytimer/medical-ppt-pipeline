@@ -1,0 +1,61 @@
+{
+  "schema": "medical-ppt-account-profiles-v1",
+  "profile_id": "six-synthetic-accounts-v1",
+  "theme_policy": "assets/cover-backgrounds/approved-cover-backgrounds.json",
+  "accounts": [
+    {
+      "account_id": "account-a",
+      "cover_renderer": "avatar_dual_v1",
+      "cover_root": "assets/accounts/account-a/backgrounds",
+      "dramatic_background": "assets/accounts/account-a/dramatic-background.png",
+      "avatar_template_root": "assets/accounts/account-a/portrait-templates",
+      "avatar_template_root_landscape": "assets/accounts/account-a/landscape-templates",
+      "avatar_rotation": ["guide", "case", "scene"]
+    },
+    {
+      "account_id": "account-b",
+      "cover_renderer": "medical_dual_v1",
+      "cover_root": "assets/accounts/account-b/backgrounds",
+      "avatar": "assets/accounts/account-b/avatar.png"
+    },
+    {
+      "account_id": "account-c",
+      "cover_renderer": "medical_dual_v1",
+      "cover_root": "assets/accounts/account-c/backgrounds",
+      "avatar": "assets/accounts/account-c/avatar.png"
+    },
+    {
+      "account_id": "account-d",
+      "cover_renderer": "medical_dual_v1",
+      "cover_root": "assets/accounts/account-d/backgrounds",
+      "avatar": "assets/accounts/account-d/avatar.png"
+    },
+    {
+      "account_id": "account-e",
+      "cover_renderer": "medical_dual_v1",
+      "cover_root": "assets/accounts/account-e/backgrounds",
+      "avatar": "assets/accounts/account-e/avatar.png"
+    },
+    {
+      "account_id": "account-f",
+      "cover_renderer": "medical_dual_v1",
+      "cover_root": "assets/accounts/account-f/backgrounds",
+      "avatar": "assets/accounts/account-f/avatar.png"
+    }
+  ],
+  "theme_files": [
+    "01-nursing-management.png",
+    "02-respiratory.png",
+    "03-cardiovascular.png",
+    "04-digestive.png",
+    "05-orthopedics.png",
+    "06-neurology.png",
+    "07-emergency.png",
+    "08-urology.png",
+    "09-patient-safety.png",
+    "10-wound-care.png",
+    "11-ent.png",
+    "12-pediatrics.png",
+    "13-obstetrics.png"
+  ]
+}

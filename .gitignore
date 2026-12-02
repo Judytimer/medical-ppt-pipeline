@@ -1,0 +1,65 @@
+# Secrets and machine-local configuration
+.env
+.env.*
+!.env.example
+**/.private/
+*.key
+*.pem
+*.pfx
+*.p12
+/config/*.local.*
+/.codex-work/
+/.tmp/
+/tmp/
+
+# Python, Node, editor and OS caches
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+node_modules/
+.venv/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Generated state, logs and databases
+/runs/
+/input/
+*.log
+*.sqlite
+*.sqlite3
+*.db
+*.pid
+*.tmp
+*.bak
+*.bak-*
+
+# Real PPTs, exports and delivery packages stay local
+*.ppt
+*.pptx
+*.pptm
+*.pps
+*.ppsx
+*.zip
+*.7z
+*.rar
+
+# Workspace-only medical/business material
+/assets/
+/10份样品/
+/20??????/
+/Downloads补充/
+/LibreOffice对照实验-*/
+/医疗拼图/
+/封面原型/
+/脚本诊断-*/
+/Computer-Use*.md
+/AGENTS.md
+
+# The production account map is private; publish only the portable example.
+/.agents/skills/medical-ppt-pipeline/assets/account-profiles/*.json
+!/.agents/skills/medical-ppt-pipeline/assets/account-profiles/*.example.json
